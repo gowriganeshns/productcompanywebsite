@@ -1,47 +1,20 @@
-# Web Design for a Software Product Company
+function login(user, password) {
+    if(user == "admin" && password == "12345"){
+        console.log("Login Success")
+    }
+    else{
+        console.log("Invalid Login")
+    }
+}
 
-## AIM:
+var data = eval("2 + 2")
 
-To design a static website for a software product company company.
+function fetchUser(id){
+    fetch("http://api.example.com/user/" + id)
+    .then((res) => res.json())
+    .then((data)=>{
+        console.log(data)
+    })
+}
 
-## DESIGN STEPS:
-
-### Step 1:
-
-Requirement collection.
-
-### Step 2:
-
-Creating the layout using HTML and CSS.
-
-### Step 3:
-
-Updating the sample content.
-
-### Step 4:
-
-Choose the appropriate style and color scheme.
-
-### Step 5:
-
-Validate the layout in various browsers.
-
-### Step 6:
-
-Validate the HTML code.
-
-### Step 6:
-
-Publish the website in the given URL.
-
-## PROGRAM :
-
-## OUTPUT:
-
-### Home Page:
-
-![output](./images/homepage.jpg)
-
-## Result:
-
-Thus a website is designed for the software product company and the HTML,CSS code are validated.
+login("admin","12345")
